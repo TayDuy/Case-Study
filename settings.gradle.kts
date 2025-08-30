@@ -1,0 +1,1 @@
+rootProject.name = "Phan_mem_tinh_tien"
